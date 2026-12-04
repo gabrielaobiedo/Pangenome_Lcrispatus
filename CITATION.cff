@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Si utilizas estos scripts, cita este repositorio."
 type: software
-title: "Scripts bioinformáticos para el análisis pangenómico y filogenómico de Lactobacillus crispatus"
+title: "Flujo bioinformático para el análisis pangenómico y funcional de Lactobacillus crispatus"
 authors:
   - family-names: "Obiedo Quispe"
     given-names: "Shanaldy Gabriela"
